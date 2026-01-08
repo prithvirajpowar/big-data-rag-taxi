@@ -1,0 +1,31 @@
+ Execution Guide
+Step 1: Run the ETL Pipeline
+This script processes the raw big data and creates the Gold Summary table.
+Bash or shell
+
+python pipeline.py
+
+Output: SUCCESS: Summary table saved to data/gold/taxi_summary.parquet
+
+Step 2: Start the RAG Chatbot
+This script creates the Vector Embeddings, indexes them into Qdrant, and starts the web API.
+
+Bash or shell 
+
+python rag_api.py
+
+Output: Uvicorn running on http://127.0.0.1:8000
+
+Step 3: Use the System
+Open your web browser and go to: http://127.0.0.1:8000/docs
+Click on the POST /ask endpoint.
+Click Try it out.
+Enter a question in the JSON body:
+JSON format
+
+{
+  "q": "What was the average fare on January 2nd?"
+}
+Click Execute.
+
+for demo check the image image.png

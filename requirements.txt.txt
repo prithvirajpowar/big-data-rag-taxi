@@ -1,0 +1,9 @@
+pyspark==3.5.0
+delta-spark==3.0.0
+pandas
+fastapi
+uvicorn
+sentence-transformers
+qdrant-client
+requests
+pyarrow

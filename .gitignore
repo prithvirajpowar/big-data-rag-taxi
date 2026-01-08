@@ -1,0 +1,10 @@
+# Ignore Data Files (Too big for GitHub)
+data/
+qdrant_local_db/
+
+# Ignore Python Cache
+__pycache__/
+*.pyc
+
+# Ignore VS Code settings
+.vscode/
